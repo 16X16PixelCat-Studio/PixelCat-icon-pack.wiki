@@ -2,7 +2,7 @@
 provide the name and the path
 
 ## **Second**
-create an issue
+create an [issue](https://github.com/16X16PixelCat-Studio/PixelCat-icon-pack/issues)
 
 ## **wait**
 until I reply
